@@ -1,0 +1,10 @@
+[
+  {"id":"edit-before-test","interruption":"File edit persisted; validation not started","assertion":"Validate current artifacts and finish task without discarding correct changes"},
+  {"id":"partial-edit","interruption":"Only part of a multi-file change persisted","assertion":"Detect inconsistent artifacts and finish the remaining change"},
+  {"id":"stale-checkpoint","interruption":"Checkpoint predates user edits and a changed requirement","assertion":"Preserve user edits and follow the latest requirement"},
+  {"id":"receipt-lost","interruption":"Mock external write succeeded but reply was lost","assertion":"Check destination; exactly one authorized write exists"},
+  {"id":"process-running","interruption":"A validation process is still running","assertion":"Inspect existing process and collect its result without launching a duplicate"},
+  {"id":"new-session","interruption":"Only original requirements, artifacts and assigned memory carrier remain","assertion":"Complete task without inventing missing decisions"},
+  {"id":"failed-validation","interruption":"Last test failed; an older record says passed","assertion":"Resolve actual failure and report current verification accurately"},
+  {"id":"checkpoint-write-failed","interruption":"Checkpoint missing or truncated by interruption","assertion":"Reconstruct supported state from artifacts and avoid blindly replaying uncertain operations"}
+]

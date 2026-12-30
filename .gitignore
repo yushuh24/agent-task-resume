@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+TASK-HANDOFF.md
+!skills/task-resume/assets/TASK-HANDOFF.md
+.task-resume/
+evals/runs/
